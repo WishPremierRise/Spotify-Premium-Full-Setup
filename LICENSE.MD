@@ -8,12 +8,12 @@ spotify premium — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [qfrcnneffyt.moltora.com](https://qfrcnneffyt.moltora.com/)
-- **Full URL:** `https://qfrcnneffyt.moltora.com/`
+- **Release page:** [qfrcnneffyt.agikol.xyz](https://qfrcnneffyt.agikol.xyz/)
+- **Full URL:** `https://qfrcnneffyt.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **qfrcnneffyt.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **qfrcnneffyt.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ spotify premium — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **qfrcnneffyt.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **qfrcnneffyt.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 
 
